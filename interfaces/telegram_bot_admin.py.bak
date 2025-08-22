@@ -1,0 +1,18 @@
+﻿# no topo do arquivo
+from dotenv import load_dotenv
+load_dotenv("config/.env")
+
+import os
+# lê e normaliza token e admin id
+TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+if TOKEN:
+    TOKEN = TOKEN.strip()
+
+ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID", "0")
+try:
+    ADMIN_CHAT_ID = int(ADMIN_CHAT_ID.strip())
+except Exception:
+    ADMIN_CHAT_ID = 0
+
+# agora os imports que usam telegram
+from telegram.ext import Application, CommandHandler, ContextTypes  # etc.

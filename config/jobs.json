@@ -1,0 +1,31 @@
+{
+  "jobs": [
+    {
+      "name": "BTC 1m — MA(9/21)",
+      "symbol": "BTCUSDT",
+      "interval": "1m",
+      "strategy": "ma",
+      "params": { "fast": 9, "slow": 21 },
+      "min_confidence": 0.05,
+      "cooldown_mult": 3.0
+    },
+    {
+      "name": "ETH 5m — MA(9/21)",
+      "symbol": "ETHUSDT",
+      "interval": "5m",
+      "strategy": "ma",
+      "params": { "fast": 9, "slow": 21 },
+      "min_confidence": 0.05,
+      "cooldown_mult": 3.0
+    },
+    {
+      "name": "BTC 15m — RSI(14,30/70)",
+      "symbol": "BTCUSDT",
+      "interval": "15m",
+      "strategy": "rsi",
+      "params": { "period": 14, "low": 30, "high": 70 },
+      "min_confidence": 0.05,
+      "cooldown_mult": 3.0
+    }
+  ]
+}

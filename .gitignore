@@ -1,0 +1,10 @@
+﻿.venv/
+_reports/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.env
+dist/
+build/
+node_modules/
